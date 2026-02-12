@@ -1,0 +1,100 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Изучить Python",
+      "description": "Просмотреть основы языка, функции, классы и исключения",
+      "priority": "Высокий",
+      "created_at": "2026-02-12 10:30",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Создать To-Do приложение",
+      "description": "Написать GUI на Tkinter, добавить сохранение в JSON",
+      "priority": "Высокий",
+      "created_at": "2026-02-12 11:45",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Купить продукты",
+      "description": "Молоко, хлеб, яйца, сыр, помидоры",
+      "priority": "Средний",
+      "created_at": "2026-02-12 09:15",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Сделать зарядку",
+      "description": "15 минут утренней йоги",
+      "priority": "Низкий",
+      "created_at": "2026-02-12 08:00",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Прочитать книгу",
+      "description": "Главы 5-7 по 'Чистый Python'",
+      "priority": "Средний",
+      "created_at": "2026-02-11 20:20",
+      "completed": true
+    },
+    {
+      "id": 6,
+      "title": "Заплатить за интернет",
+      "description": "Оплатить до 20 февраля, сумма 500 руб",
+      "priority": "Высокий",
+      "created_at": "2026-02-10 14:30",
+      "completed": false
+    },
+    {
+      "id": 7,
+      "title": "Позвонить родителям",
+      "description": "Узнать как дела, поздравить с праздником",
+      "priority": "Средний",
+      "created_at": "2026-02-12 16:00",
+      "completed": false
+    },
+    {
+      "id": 8,
+      "title": "Вынести мусор",
+      "description": "",
+      "priority": "Низкий",
+      "created_at": "2026-02-12 18:30",
+      "completed": true
+    },
+    {
+      "id": 9,
+      "title": "Подготовить отчет",
+      "description": "Собрать статистику за январь, сделать графики",
+      "priority": "Высокий",
+      "created_at": "2026-02-09 09:00",
+      "completed": false
+    },
+    {
+      "id": 10,
+      "title": "Записаться к врачу",
+      "description": "Стоматолог, профилактический осмотр",
+      "priority": "Средний",
+      "created_at": "2026-02-08 11:10",
+      "completed": false
+    },
+    {
+      "id": 11,
+      "title": "Обновить резюме",
+      "description": "Добавить новые проекты и навыки",
+      "priority": "Средний",
+      "created_at": "2026-02-07 13:25",
+      "completed": false
+    },
+    {
+      "id": 12,
+      "title": "Посмотреть вебинар",
+      "description": "Тема: Современный Python. Запись от 10.02",
+      "priority": "Низкий",
+      "created_at": "2026-02-06 19:40",
+      "completed": true
+    }
+  ]
+}
